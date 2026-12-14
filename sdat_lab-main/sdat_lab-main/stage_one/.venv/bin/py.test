@@ -1,0 +1,6 @@
+#!/home/hutest/lab/sdat_lab/sdat_lab-main/sdat_lab-main/stage_one/.venv/bin/python
+import sys
+from _pytest.config import _console_main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(_console_main())

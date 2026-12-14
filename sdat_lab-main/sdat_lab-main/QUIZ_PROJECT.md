@@ -2,6 +2,8 @@
 
 ## Goal
 
+123
+
 Build a small, command-line quiz game in Python. You will practice breaking a
 problem into testable pieces and using the **red-green-refactor** cycle:
 
@@ -9,7 +11,7 @@ problem into testable pieces and using the **red-green-refactor** cycle:
    fails for the expected reason.
 2. **Green:** write the simplest code that makes the test pass.
 3. **Refactor:** improve the code without changing its behavior, then run the
-   tests again.
+   tests again
 
 Do not write the whole program first and add tests afterward. Keep the tests
 passing as you build the game one behavior at a time.

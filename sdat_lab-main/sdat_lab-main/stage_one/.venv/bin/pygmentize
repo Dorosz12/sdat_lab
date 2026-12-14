@@ -1,0 +1,6 @@
+#!/home/hutest/lab/sdat_lab/sdat_lab-main/sdat_lab-main/stage_one/.venv/bin/python
+import sys
+from pygments.cmdline import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())
