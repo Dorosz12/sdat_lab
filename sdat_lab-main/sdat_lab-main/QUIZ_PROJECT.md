@@ -3,6 +3,7 @@
 ## Goal
 
 123
+456
 
 Build a small, command-line quiz game in Python. You will practice breaking a
 problem into testable pieces and using the **red-green-refactor** cycle:
